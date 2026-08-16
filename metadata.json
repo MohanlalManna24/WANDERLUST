@@ -1,0 +1,6 @@
+{
+  "name": "Wanderlust Travel & Bookings",
+  "description": "A luxury travel booking platform featuring destinations, tour packages, search & filters, protected user dashboard, booking management, and modular Axios API architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
